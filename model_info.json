@@ -1,0 +1,11 @@
+{
+  "features": [
+    "temperature",
+    "vibration",
+    "pressure",
+    "rpm",
+    "humidity"
+  ],
+  "target": "failure_24h",
+  "description": "Synthetic demonstration model"
+}
